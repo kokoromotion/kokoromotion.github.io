@@ -78,8 +78,6 @@
         .header-cta { display: flex; gap: 8px; align-items: center; }
         .btn-tel { display: flex; align-items: center; gap: 6px; background: var(--green-deep); color: white; padding: 8px 14px; border-radius: 6px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.03em; transition: background 0.2s; }
         .btn-tel:hover { background: var(--green-mid); }
-        .btn-line { display: flex; align-items: center; gap: 6px; background: #06C755; color: white; padding: 8px 14px; border-radius: 6px; font-size: 0.8rem; font-weight: 500; transition: opacity 0.2s; }
-        .btn-line:hover { opacity: 0.88; }
 
         .hero { margin-top: 64px; min-height: 92vh; position: relative; display: flex; align-items: center; overflow: hidden; background: var(--green-deep); }
         .hero-bg { position: absolute; inset: 0; background-image: url('images/treatment-hands.jpg'); background-size: cover; background-position: center 30%; opacity: 0.35; }
@@ -90,11 +88,10 @@
         .hero h1 { font-family: 'Shippori Mincho', serif; font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 700; color: white; line-height: 1.5; letter-spacing: 0.04em; margin-bottom: 20px; }
         .hero h1 em { font-style: normal; color: var(--green-light); }
         .hero-sub { font-size: 0.95rem; color: rgba(255,255,255,0.82); line-height: 1.9; margin-bottom: 32px; font-weight: 300; }
-        .hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
-        .btn-primary { display: inline-flex; align-items: center; gap: 8px; background: white; color: var(--green-deep); padding: 14px 24px; border-radius: 8px; font-weight: 600; font-size: 0.9rem; letter-spacing: 0.03em; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+        .hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+        .btn-primary { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 2px; background: white; color: var(--green-deep); padding: 14px 24px; border-radius: 8px; font-weight: 600; font-size: 1.05rem; letter-spacing: 0.03em; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 20px rgba(0,0,0,0.15); font-family: 'Shippori Mincho', serif; }
         .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.2); }
-        .btn-secondary { display: inline-flex; align-items: center; gap: 8px; background: #06C755; color: white; padding: 14px 24px; border-radius: 8px; font-weight: 600; font-size: 0.9rem; letter-spacing: 0.03em; transition: transform 0.2s, opacity 0.2s; box-shadow: 0 4px 20px rgba(6,199,85,0.3); }
-        .btn-secondary:hover { transform: translateY(-2px); opacity: 0.92; }
+        .btn-primary small { font-family: 'Noto Sans JP', sans-serif; font-size: 0.72rem; font-weight: 400; opacity: 0.7; letter-spacing: 0.04em; }
         .hero-scroll { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 6px; color: rgba(255,255,255,0.5); font-size: 0.68rem; letter-spacing: 0.1em; animation: bounce 2s infinite; }
         @keyframes bounce { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(6px); } }
 
@@ -188,12 +185,9 @@
         .map-wrap { border-radius: 12px; overflow: hidden; margin-bottom: 28px; height: 220px; }
         .map-wrap iframe { width: 100%; height: 100%; border: none; }
         .access-buttons { display: flex; flex-direction: column; gap: 12px; }
-        .access-btn-tel { display: flex; align-items: center; justify-content: center; gap: 10px; background: white; color: var(--green-deep); padding: 16px 24px; border-radius: 10px; font-weight: 700; font-size: 1rem; letter-spacing: 0.04em; transition: transform 0.2s; box-shadow: 0 4px 20px rgba(0,0,0,0.2); text-align: center; flex-direction: column; line-height: 1.4; }
+        .access-btn-tel { display: flex; align-items: center; justify-content: center; gap: 4px; background: white; color: var(--green-deep); padding: 16px 24px; border-radius: 10px; font-weight: 700; font-size: 1.15rem; letter-spacing: 0.04em; transition: transform 0.2s; box-shadow: 0 4px 20px rgba(0,0,0,0.2); text-align: center; flex-direction: column; line-height: 1.4; font-family: 'Shippori Mincho', serif; }
         .access-btn-tel:hover { transform: translateY(-2px); }
-        .access-btn-tel-sub { font-size: 0.75rem; font-weight: 400; opacity: 0.7; }
-        .access-btn-line { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; background: #06C755; color: white; padding: 16px 24px; border-radius: 10px; font-weight: 700; font-size: 1rem; letter-spacing: 0.04em; transition: transform 0.2s, opacity 0.2s; box-shadow: 0 4px 20px rgba(6,199,85,0.3); text-align: center; line-height: 1.4; }
-        .access-btn-line:hover { transform: translateY(-2px); opacity: 0.92; }
-        .access-btn-line-sub { font-size: 0.75rem; font-weight: 400; opacity: 0.85; }
+        .access-btn-tel-sub { font-size: 0.75rem; font-weight: 400; opacity: 0.7; font-family: 'Noto Sans JP', sans-serif; }
 
         footer { background: #1a2e22; padding: 32px 24px; text-align: center; }
         .footer-logo { font-family: 'Shippori Mincho', serif; font-size: 1.1rem; font-weight: 700; color: var(--green-light); letter-spacing: 0.06em; margin-bottom: 8px; }
@@ -201,10 +195,8 @@
         .footer-copy { font-size: 0.72rem; color: rgba(255,255,255,0.28); letter-spacing: 0.06em; }
 
         .float-cta { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; z-index: 90; width: calc(100% - 40px); max-width: 480px; }
-        .float-btn-tel { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; background: var(--green-deep); color: white; padding: 14px 16px; border-radius: 10px; font-weight: 700; font-size: 0.85rem; box-shadow: 0 4px 20px rgba(45,90,61,0.4); transition: transform 0.2s; }
+        .float-btn-tel { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--green-deep); color: white; padding: 15px 16px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; letter-spacing: 0.03em; box-shadow: 0 4px 20px rgba(45,90,61,0.4); transition: transform 0.2s; }
         .float-btn-tel:hover { transform: translateY(-2px); }
-        .float-btn-line { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; background: #06C755; color: white; padding: 14px 16px; border-radius: 10px; font-weight: 700; font-size: 0.85rem; box-shadow: 0 4px 20px rgba(6,199,85,0.35); transition: transform 0.2s; }
-        .float-btn-line:hover { transform: translateY(-2px); }
 
         .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
         .fade-in.visible { opacity: 1; transform: translateY(0); }
@@ -226,8 +218,7 @@
             <span>台東区入谷 — 肩こり・腰痛・膝の不安</span>
         </div>
         <div class="header-cta">
-            <a href="tel:03-5603-4115" class="btn-tel" aria-label="電話で予約">📞 電話</a>
-            <a href="https://lin.ee/VZpvqCC" class="btn-line" aria-label="LINEで予約">💬 LINE</a>
+            <a href="tel:03-5603-4115" class="btn-tel" aria-label="電話で予約">📞 電話予約</a>
         </div>
     </header>
 
@@ -247,8 +238,7 @@
                 お一人おひとりの状態に合わせた施術を行っています。
             </p>
             <div class="hero-buttons">
-                <a href="tel:03-5603-4115" class="btn-primary">📞 電話で予約・相談する</a>
-                <a href="https://lin.ee/VZpvqCC" class="btn-secondary">💬 LINEで予約・相談する</a>
+                <a href="tel:03-5603-4115" class="btn-primary">電話予約 03-5603-4115<small>予約の方を優先してご案内しています</small></a>
             </div>
         </div>
         <div class="hero-scroll" aria-hidden="true">
@@ -477,12 +467,8 @@
             </div>
             <div class="access-buttons fade-in">
                 <a href="tel:03-5603-4115" class="access-btn-tel">
-                    <span>📞 電話で予約・相談する</span>
-                    <span class="access-btn-tel-sub">03-5603-4115</span>
-                </a>
-                <a href="https://lin.ee/VZpvqCC" class="access-btn-line" target="_blank" rel="noopener">
-                    <span>💬 LINEで予約・相談する</span>
-                    <span class="access-btn-line-sub">24時間受付</span>
+                    <span>電話予約 03-5603-4115</span>
+                    <span class="access-btn-tel-sub">予約の方を優先してご案内しています</span>
                 </a>
             </div>
         </div>
@@ -498,8 +484,7 @@
     </footer>
 
     <div class="float-cta" role="navigation" aria-label="予約ボタン">
-        <a href="tel:03-5603-4115" class="float-btn-tel">📞 電話で予約</a>
-        <a href="https://lin.ee/VZpvqCC" class="float-btn-line" target="_blank" rel="noopener">💬 LINEで予約</a>
+        <a href="tel:03-5603-4115" class="float-btn-tel">📞 電話予約 03-5603-4115</a>
     </div>
 
     <script>
