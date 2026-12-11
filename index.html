@@ -178,10 +178,12 @@
         .price-table tr:hover { background: var(--green-pale); }
         .price-table td { padding: 14px 16px; font-size: 0.88rem; color: var(--text-mid); vertical-align: top; line-height: 1.7; }
         .price-table td:last-child { text-align: right; font-weight: 600; color: var(--green-deep); white-space: nowrap; font-family: 'Shippori Mincho', serif; font-size: 1rem; }
-        .risk-list { list-style: none; border: 1px solid var(--border); border-top: none; border-radius: 0 0 8px 8px; overflow: hidden; background: white; }
-        .risk-list li { padding: 14px 16px; border-bottom: 1px solid var(--border); font-size: 0.88rem; color: var(--text-mid); line-height: 1.7; }
-        .risk-list li:last-child { border-bottom: none; }
-        .risk-list strong { display: block; color: var(--green-deep); font-weight: 600; margin-bottom: 2px; }
+        .risk-box { border: 1px solid var(--border); border-top: none; border-radius: 0 0 8px 8px; background: white; padding: 16px; }
+        .risk-lead { font-size: 0.84rem; color: var(--text-soft); line-height: 1.8; margin-bottom: 10px; }
+        .risk-list { list-style: none; }
+        .risk-list li { font-size: 0.84rem; color: var(--text-mid); line-height: 1.8; padding: 3px 0; }
+        .risk-list strong { color: var(--green-deep); font-weight: 600; }
+        .risk-list strong::after { content: "："; }
         .price-note { font-size: 0.8rem; color: var(--text-soft); margin-top: 12px; line-height: 1.7; padding: 0 4px; }
 
         /* ===== Gallery ===== */
@@ -371,7 +373,9 @@
                 </table>
             </div>
             <div class="price-group fade-in">
-                <div class="price-group-title">【自費施術を受ける前に】</div>
+                <div class="price-group-title">【自費施術について】</div>
+                <div class="risk-box">
+                <p class="risk-lead">厚生労働省のガイドライン（2025年2月）に沿って、自費施術のあとに起こることがある体の反応と、回数の考え方をお知らせしています。</p>
                 <ul class="risk-list">
                     <li><strong>鍼・美容鍼</strong>鍼を刺したところに、内出血（青あざ）が出ることがあります。1〜2週間ほどで消えます。</li>
                     <li><strong>お灸</strong>あとが赤くなったり、まれに水ぶくれになったりすることがあります。</li>
@@ -380,6 +384,7 @@
                     <li><strong>施術のあと</strong>一時的に、だるさや眠気、筋肉痛のような感じが出ることがあります。</li>
                     <li><strong>回数と間隔</strong>施術の回数や間隔は、状態をうかがってご提案します。</li>
                 </ul>
+                </div>
             </div>
             <div class="price-group fade-in">
                 <div class="price-group-title">【交通事故・自賠責保険対応】</div>
