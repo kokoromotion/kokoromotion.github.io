@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>こころ鍼灸接骨院 | 台東区入谷 – 肩こり・腰痛・膝の不安</title>
-    <meta name="description" content="台東区入谷の鍼灸・接骨・整体院。肩こり・腰痛・膝の不安を、姿勢や動き方から丁寧に施術。国家資格者が対応。電話03-5603-4115">
-    
+    <title>こころ鍼灸接骨院｜台東区入谷の鍼灸・接骨・整体</title>
+    <meta name="description" content="台東区入谷の鍼灸接骨院。痛む場所だけでなく、姿勢や動き方も確かめながら、手技・鍼灸・整体を組み合わせて施術します。日比谷線入谷駅1番出口から徒歩約3分。電話予約 03-5603-4115">
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -30,9 +30,33 @@
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+          "dayOfWeek": ["Monday","Tuesday","Thursday","Friday"],
           "opens": "09:00",
-          "closes": "19:00"
+          "closes": "12:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Thursday","Friday"],
+          "opens": "13:30",
+          "closes": "18:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Wednesday"],
+          "opens": "09:00",
+          "closes": "13:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday"],
+          "opens": "09:00",
+          "closes": "12:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday"],
+          "opens": "13:30",
+          "closes": "17:00"
         }
       ],
       "priceRange": "¥¥",
@@ -67,6 +91,7 @@
         img { max-width: 100%; height: auto; display: block; }
         a { color: inherit; text-decoration: none; }
 
+        /* ===== Header ===== */
         header {
             position: fixed; top: 0; left: 0; right: 0; z-index: 100;
             background: rgba(250, 248, 244, 0.95); backdrop-filter: blur(8px);
@@ -79,15 +104,17 @@
         .btn-tel { display: flex; align-items: center; gap: 6px; background: var(--green-deep); color: white; padding: 8px 14px; border-radius: 6px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.03em; transition: background 0.2s; }
         .btn-tel:hover { background: var(--green-mid); }
 
-        .hero { margin-top: 64px; min-height: 92vh; position: relative; display: flex; align-items: center; overflow: hidden; background: var(--green-deep); }
+        /* ===== Hero ===== */
+        .hero { margin-top: 64px; min-height: 88vh; position: relative; display: flex; align-items: center; overflow: hidden; background: var(--green-deep); }
         .hero-bg { position: absolute; inset: 0; background-image: url('images/treatment-hands.jpg'); background-size: cover; background-position: center 30%; opacity: 0.35; }
         .hero-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(45,90,61,0.92) 0%, rgba(45,90,61,0.7) 50%, rgba(45,90,61,0.4) 100%); }
         .hero-content { position: relative; z-index: 2; padding: 60px 28px 80px; max-width: 680px; animation: fadeUp 0.9s ease both; }
         @keyframes fadeUp { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
         .hero-label { display: inline-block; background: var(--accent-warm); color: white; font-size: 0.72rem; letter-spacing: 0.12em; padding: 5px 12px; border-radius: 3px; margin-bottom: 20px; font-weight: 500; }
-        .hero h1 { font-family: 'Shippori Mincho', serif; font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 700; color: white; line-height: 1.5; letter-spacing: 0.04em; margin-bottom: 20px; }
+        .hero h1 { font-family: 'Shippori Mincho', serif; font-size: clamp(1.5rem, 6vw, 2.8rem); font-weight: 700; color: white; line-height: 1.5; letter-spacing: 0.04em; margin-bottom: 20px; }
         .hero h1 em { font-style: normal; color: var(--green-light); }
-        .hero-sub { font-size: 0.95rem; color: rgba(255,255,255,0.82); line-height: 1.9; margin-bottom: 32px; font-weight: 300; }
+        .hero-sub { font-size: 0.95rem; color: rgba(255,255,255,0.82); line-height: 1.9; margin-bottom: 20px; font-weight: 300; }
+        .hero-tagline { font-family: 'Shippori Mincho', serif; font-size: 1.05rem; color: var(--accent-light); letter-spacing: 0.08em; margin-bottom: 32px; }
         .hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
         .btn-primary { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 2px; background: white; color: var(--green-deep); padding: 14px 24px; border-radius: 8px; font-weight: 600; font-size: 1.05rem; letter-spacing: 0.03em; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 20px rgba(0,0,0,0.15); font-family: 'Shippori Mincho', serif; }
         .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.2); }
@@ -95,6 +122,7 @@
         .hero-scroll { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 6px; color: rgba(255,255,255,0.5); font-size: 0.68rem; letter-spacing: 0.1em; animation: bounce 2s infinite; }
         @keyframes bounce { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(6px); } }
 
+        /* ===== Common ===== */
         section { padding: 72px 24px; }
         .section-inner { max-width: 720px; margin: 0 auto; }
         .section-label { font-size: 0.7rem; letter-spacing: 0.18em; color: var(--green-mid); text-transform: uppercase; font-weight: 500; margin-bottom: 4px; }
@@ -102,60 +130,25 @@
         .section-title { font-family: 'Shippori Mincho', serif; font-size: clamp(1.4rem, 4vw, 2rem); font-weight: 700; color: var(--text-dark); line-height: 1.5; letter-spacing: 0.04em; margin-bottom: 32px; }
         .divider { width: 40px; height: 3px; background: var(--green-mid); margin: 16px 0 32px; border-radius: 2px; }
 
-        .trouble { background: var(--warm-white); }
-        .trouble-list { list-style: none; display: flex; flex-direction: column; gap: 0; margin-bottom: 40px; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
-        .trouble-list li { display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-bottom: 1px solid var(--border); font-size: 0.92rem; color: var(--text-mid); background: white; transition: background 0.2s; }
-        .trouble-list li:last-child { border-bottom: none; }
-        .trouble-list li:hover { background: var(--green-pale); }
-        .trouble-list li::before { content: ''; width: 8px; height: 8px; min-width: 8px; border-radius: 50%; background: var(--green-mid); }
-        .trouble-closing { background: var(--green-pale); border-left: 4px solid var(--green-mid); padding: 20px 20px; border-radius: 0 8px 8px 0; font-size: 0.9rem; color: var(--text-mid); line-height: 1.9; }
-
-        .features { background: var(--cream); }
-        .feature-card { background: white; border-radius: 16px; overflow: hidden; margin-bottom: 20px; box-shadow: 0 2px 20px var(--shadow); display: flex; flex-direction: column; transition: transform 0.3s, box-shadow 0.3s; }
-        .feature-card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px var(--shadow); }
-        .feature-img { width: 100%; height: 220px; object-fit: cover; }
-        .feature-body { padding: 24px 22px; }
-        .feature-num { font-family: 'Shippori Mincho', serif; font-size: 2.5rem; font-weight: 700; color: var(--green-pale); line-height: 1; margin-bottom: 4px; }
-        .feature-title { font-family: 'Shippori Mincho', serif; font-size: 1.1rem; font-weight: 700; color: var(--green-deep); margin-bottom: 12px; line-height: 1.5; }
-        .feature-text { font-size: 0.88rem; color: var(--text-soft); line-height: 1.9; }
-
-        .staff { background: var(--green-deep); }
-        .staff .section-title { color: white; }
-        .staff .section-label { color: var(--green-light); }
-        .staff .section-label-sub { color: rgba(255,255,255,0.45); }
-        .staff .divider { background: var(--green-light); }
-        .staff-card { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 16px; overflow: hidden; margin-bottom: 20px; backdrop-filter: blur(4px); }
+        /* ===== Staff ===== */
+        .staff { background: var(--warm-white); }
+        .staff-card { background: white; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; margin-bottom: 20px; box-shadow: 0 2px 20px var(--shadow); }
         .staff-img { width: 100%; height: 260px; object-fit: cover; object-position: center top; }
         .staff-body { padding: 24px 22px; }
-        .staff-name { font-family: 'Shippori Mincho', serif; font-size: 1.2rem; font-weight: 700; color: white; margin-bottom: 4px; letter-spacing: 0.06em; }
-        .staff-kana { font-size: 0.75rem; color: var(--green-light); letter-spacing: 0.08em; margin-bottom: 10px; }
-        .staff-license { display: inline-block; background: rgba(122,173,138,0.2); border: 1px solid var(--green-light); color: var(--green-light); font-size: 0.72rem; padding: 4px 10px; border-radius: 4px; margin-bottom: 14px; letter-spacing: 0.05em; }
-        .staff-text { font-size: 0.87rem; color: rgba(255,255,255,0.75); line-height: 1.95; }
+        .staff-name { font-family: 'Shippori Mincho', serif; font-size: 1.2rem; font-weight: 700; color: var(--text-dark); margin-bottom: 4px; letter-spacing: 0.06em; }
+        .staff-kana { font-size: 0.75rem; color: var(--green-mid); letter-spacing: 0.08em; margin-bottom: 10px; }
+        .staff-license { display: inline-block; background: var(--green-pale); border: 1px solid var(--green-light); color: var(--green-deep); font-size: 0.72rem; padding: 4px 10px; border-radius: 4px; margin-bottom: 14px; letter-spacing: 0.05em; }
+        .staff-text { font-size: 0.87rem; color: var(--text-mid); line-height: 1.95; }
 
-        .philosophy { background: var(--cream); }
-        .philosophy-quote { font-family: 'Shippori Mincho', serif; font-size: clamp(1rem, 3vw, 1.3rem); font-weight: 500; color: var(--green-deep); line-height: 2; letter-spacing: 0.06em; padding: 28px 24px; border-left: 4px solid var(--green-mid); background: var(--green-pale); border-radius: 0 12px 12px 0; margin-bottom: 28px; }
+        /* ===== View (当院の見方) ===== */
+        .view { background: var(--cream); }
+        .view-item { background: white; border-radius: 16px; padding: 24px 22px; margin-bottom: 16px; box-shadow: 0 2px 20px var(--shadow); }
+        .view-num { font-family: 'Shippori Mincho', serif; font-size: 2.2rem; font-weight: 700; color: var(--green-pale); line-height: 1; margin-bottom: 6px; }
+        .view-title { font-family: 'Shippori Mincho', serif; font-size: 1.1rem; font-weight: 700; color: var(--green-deep); margin-bottom: 10px; line-height: 1.5; }
+        .view-text { font-size: 0.88rem; color: var(--text-soft); line-height: 1.9; }
+        .view-closing { margin-top: 28px; background: var(--green-pale); border-left: 4px solid var(--green-mid); padding: 20px; border-radius: 0 8px 8px 0; font-size: 0.9rem; color: var(--text-mid); line-height: 1.9; }
 
-        /* ===== Media Section ===== */
-        .media { background: #f9f7f4; }
-        .media .section-label { color: var(--text-soft); }
-        .media .section-title { text-align: center; }
-        .media .divider { margin-left: auto; margin-right: auto; }
-        .media-lead { text-align: center; font-size: 0.9rem; color: var(--text-soft); margin-bottom: 40px; line-height: 1.8; }
-        .media-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 16px;
-        }
-        @media (max-width: 700px) {
-            .media-grid { grid-template-columns: 1fr; }
-        }
-        .media-card { display: block; background: white; border-radius: 12px; padding: 24px 20px; text-decoration: none; border: 1px solid var(--border); transition: box-shadow 0.2s, transform 0.2s; }
-        .media-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.08); transform: translateY(-2px); }
-        .media-card-label { font-size: 0.7rem; letter-spacing: 0.12em; color: var(--text-soft); margin-bottom: 8px; text-transform: uppercase; }
-        .media-card-title { font-family: 'Shippori Mincho', serif; font-size: 1rem; font-weight: 700; color: var(--text-dark); margin-bottom: 10px; line-height: 1.5; }
-        .media-card-text { font-size: 0.84rem; color: var(--text-soft); line-height: 1.7; margin-bottom: 16px; }
-        .media-card-link { font-size: 0.8rem; color: var(--green-mid); font-weight: 600; }
-
+        /* ===== Price ===== */
         .price { background: var(--warm-white); }
         .price-group { margin-bottom: 28px; }
         .price-group-title { font-family: 'Shippori Mincho', serif; font-size: 1rem; font-weight: 700; color: var(--green-deep); padding: 10px 16px; background: var(--green-pale); border-radius: 6px 6px 0 0; border-left: 4px solid var(--green-mid); }
@@ -167,12 +160,14 @@
         .price-table td:last-child { text-align: right; font-weight: 600; color: var(--green-deep); white-space: nowrap; font-family: 'Shippori Mincho', serif; font-size: 1rem; }
         .price-note { font-size: 0.8rem; color: var(--text-soft); margin-top: 12px; line-height: 1.7; padding: 0 4px; }
 
+        /* ===== Gallery ===== */
         .gallery { background: var(--cream); padding-bottom: 0; }
         .gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 32px; }
         .gallery-grid img { width: 100%; height: 160px; object-fit: cover; border-radius: 8px; transition: transform 0.3s; }
         .gallery-grid img:hover { transform: scale(1.02); }
         .gallery-grid img:first-child { grid-column: 1 / -1; height: 220px; }
 
+        /* ===== Access ===== */
         .access { background: var(--green-deep); padding-top: 60px; }
         .access .section-title { color: white; }
         .access .section-label { color: var(--green-light); }
@@ -182,6 +177,9 @@
         .access-row { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 16px; font-size: 0.88rem; color: rgba(255,255,255,0.85); line-height: 1.7; }
         .access-row:last-child { margin-bottom: 0; }
         .access-icon { font-size: 1rem; min-width: 20px; margin-top: 2px; }
+        .hours { border-collapse: collapse; font-size: 0.86rem; }
+        .hours th { text-align: left; font-weight: 500; padding: 2px 14px 2px 0; white-space: nowrap; vertical-align: top; color: rgba(255,255,255,0.9); }
+        .hours td { padding: 2px 0; color: rgba(255,255,255,0.85); }
         .map-wrap { border-radius: 12px; overflow: hidden; margin-bottom: 28px; height: 220px; }
         .map-wrap iframe { width: 100%; height: 100%; border: none; }
         .access-buttons { display: flex; flex-direction: column; gap: 12px; }
@@ -189,21 +187,31 @@
         .access-btn-tel:hover { transform: translateY(-2px); }
         .access-btn-tel-sub { font-size: 0.75rem; font-weight: 400; opacity: 0.7; font-family: 'Noto Sans JP', sans-serif; }
 
+        /* ===== Media (読む・受け取る) ===== */
+        .media { background: #f9f7f4; }
+        .media .section-label, .media .section-label-sub { text-align: center; }
+        .media .section-title { text-align: center; }
+        .media .divider { margin-left: auto; margin-right: auto; }
+        .media-lead { text-align: center; font-size: 0.9rem; color: var(--text-soft); margin-bottom: 40px; line-height: 1.8; }
+        .media-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+        @media (max-width: 700px) { .media-grid { grid-template-columns: 1fr; } }
+        .media-card { display: block; background: white; border-radius: 12px; padding: 24px 20px; border: 1px solid var(--border); transition: box-shadow 0.2s, transform 0.2s; }
+        .media-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.08); transform: translateY(-2px); }
+        .media-card-label { font-size: 0.7rem; letter-spacing: 0.12em; color: var(--text-soft); margin-bottom: 8px; }
+        .media-card-title { font-family: 'Shippori Mincho', serif; font-size: 1rem; font-weight: 700; color: var(--text-dark); margin-bottom: 10px; line-height: 1.5; }
+        .media-card-text { font-size: 0.84rem; color: var(--text-soft); line-height: 1.7; margin-bottom: 16px; }
+        .media-card-link { font-size: 0.8rem; color: var(--green-mid); font-weight: 600; }
+
+        /* ===== Footer ===== */
         footer { background: #1a2e22; padding: 32px 24px; text-align: center; }
         .footer-logo { font-family: 'Shippori Mincho', serif; font-size: 1.1rem; font-weight: 700; color: var(--green-light); letter-spacing: 0.06em; margin-bottom: 8px; }
         .footer-address { font-size: 0.78rem; color: rgba(255,255,255,0.45); line-height: 1.8; margin-bottom: 16px; }
         .footer-copy { font-size: 0.72rem; color: rgba(255,255,255,0.28); letter-spacing: 0.06em; }
 
-        .float-cta { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; z-index: 90; width: calc(100% - 40px); max-width: 480px; }
-        .float-btn-tel { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--green-deep); color: white; padding: 15px 16px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; letter-spacing: 0.03em; box-shadow: 0 4px 20px rgba(45,90,61,0.4); transition: transform 0.2s; }
-        .float-btn-tel:hover { transform: translateY(-2px); }
-
         .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
         .fade-in.visible { opacity: 1; transform: translateY(0); }
 
         @media (min-width: 600px) {
-            .feature-card { flex-direction: row; }
-            .feature-img { width: 240px; height: auto; }
             .gallery-grid { grid-template-columns: repeat(3, 1fr); }
             .gallery-grid img:first-child { grid-column: 1; height: 200px; }
             .gallery-grid img { height: 200px; }
@@ -215,30 +223,30 @@
     <header>
         <div class="logo">
             こころ鍼灸接骨院
-            <span>台東区入谷 — 肩こり・腰痛・膝の不安</span>
+            <span>台東区入谷 — 鍼灸・接骨・整体</span>
         </div>
         <div class="header-cta">
             <a href="tel:03-5603-4115" class="btn-tel" aria-label="電話で予約">📞 電話予約</a>
         </div>
     </header>
 
+    <!-- 1. 冒頭 -->
     <section class="hero" aria-label="メインビジュアル">
         <div class="hero-bg" role="img" aria-label="施術中の手元の写真"></div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <span class="hero-label">台東区入谷 ／ 国家資格者が対応</span>
+            <span class="hero-label">台東区入谷 ／ 国家資格者が施術します</span>
             <h1>
-                肩こり・腰痛・膝の不安を、<br>
-                <em>今の体で、もっと動ける。</em><br>
-                そのためにサポートします。
+                痛む場所だけでなく、<br>
+                <em>動き方</em>も見ています。
             </h1>
             <p class="hero-sub">
-                痛い場所だけでなく、姿勢や動き方も確認します。<br>
-                鍼灸・接骨・整体を組み合わせて、<br>
-                お一人おひとりの状態に合わせた施術を行っています。
+                台東区入谷の鍼灸接骨院です。<br>
+                姿勢や日常の体の使い方も確かめながら、手技・鍼灸・整体を組み合わせて施術します。
             </p>
+            <p class="hero-tagline">今の体で、もっと動ける。</p>
             <div class="hero-buttons">
-                <a href="tel:03-5603-4115" class="btn-primary">電話予約 03-5603-4115<small>予約の方を優先してご案内しています</small></a>
+                <a href="#access" class="btn-primary">アクセス・営業時間<small>入谷駅1番出口から徒歩約3分</small></a>
             </div>
         </div>
         <div class="hero-scroll" aria-hidden="true">
@@ -247,65 +255,11 @@
         </div>
     </section>
 
-    <section class="trouble" aria-labelledby="trouble-title">
-        <div class="section-inner">
-            <p class="section-label">TROUBLE</p>
-            <p class="section-label-sub">お悩み</p>
-            <h2 class="section-title" id="trouble-title">このようなお悩みは<br>ありませんか？</h2>
-            <div class="divider"></div>
-            <ul class="trouble-list">
-                <li>長年、肩こりや腰の重さを繰り返している</li>
-                <li>階段の上り下りで、不安を感じる</li>
-                <li>マッサージに行ってもすぐ元に戻ってしまう</li>
-                <li>「もう年のせいかな…」と感じている</li>
-                <li>歩き方や立ち方が、以前と少し変わってきた気がする</li>
-                <li>靴下を履く瞬間に、腰や股関節がつらい</li>
-            </ul>
-            <div class="trouble-closing">
-                つらさの出ている場所だけでなく、<strong>普段の姿勢や体の使い方</strong>も確認しながら、<br>
-                お一人おひとりに合わせた施術を行っています。<br>
-                「少しでも動きやすく過ごしたい」そんな方が、気軽に相談できる場所を目指しています。
-            </div>
-        </div>
-    </section>
-
-    <section class="features" aria-labelledby="features-title">
-        <div class="section-inner">
-            <p class="section-label">FEATURES</p>
-            <p class="section-label-sub">当院の特徴</p>
-            <h2 class="section-title" id="features-title">当院の3つの特徴</h2>
-            <div class="divider"></div>
-            <div class="feature-card fade-in">
-                <img src="images/treatment-hands.jpg" alt="施術者の手による丁寧な手技施術" class="feature-img">
-                <div class="feature-body">
-                    <div class="feature-num">01</div>
-                    <h3 class="feature-title">国家資格者が丁寧に対応します</h3>
-                    <p class="feature-text">柔道整復師・はり師・きゅう師の国家資格を持つ施術者が、状態やお悩みを確認しながら施術を行います。お一人おひとりの体の状態に合わせて、無理のない施術を心がけています。</p>
-                </div>
-            </div>
-            <div class="feature-card fade-in">
-                <img src="images/treatment-room.jpg" alt="清潔で整えられた施術室" class="feature-img">
-                <div class="feature-body">
-                    <div class="feature-num">02</div>
-                    <h3 class="feature-title">鍼灸・接骨・整体を組み合わせます</h3>
-                    <p class="feature-text">肩・腰・膝などのお悩みは、同じ症状でも原因や負担のかかり方が人によって異なります。一つの方法だけにこだわらず、手技・鍼灸・整体などを状態に合わせて組み合わせながら施術を行います。</p>
-                </div>
-            </div>
-            <div class="feature-card fade-in">
-                <img src="images/waiting-room.jpg" alt="温かみのある待合室" class="feature-img">
-                <div class="feature-body">
-                    <div class="feature-num">03</div>
-                    <h3 class="feature-title">「今の体を長く使うため」のサポート</h3>
-                    <p class="feature-text">痛みのある場所だけでなく、姿勢や動き方、普段の体の使い方も確認します。「少しでも動きやすく過ごしたい」「これからも趣味や日常生活を続けたい」そんな方に向けて、負担がたまりにくい体づくりをサポートします。</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
+    <!-- 2. 施術者 -->
     <section class="staff" aria-labelledby="staff-title">
         <div class="section-inner">
             <p class="section-label">STAFF</p>
-            <p class="section-label-sub" style="color:rgba(255,255,255,0.45);">施術者紹介</p>
+            <p class="section-label-sub">施術者紹介</p>
             <h2 class="section-title" id="staff-title">施術者のご紹介</h2>
             <div class="divider"></div>
             <div class="staff-card fade-in">
@@ -329,56 +283,35 @@
         </div>
     </section>
 
-    <section class="philosophy" aria-labelledby="philosophy-title">
+    <!-- 3. 当院の見方 -->
+    <section class="view" aria-labelledby="view-title">
         <div class="section-inner">
-            <p class="section-label">OUR PHILOSOPHY</p>
-            <p class="section-label-sub">私たちの想い</p>
-            <h2 class="section-title" id="philosophy-title">私たちの想い</h2>
+            <p class="section-label">OUR VIEW</p>
+            <p class="section-label-sub">当院の見方</p>
+            <h2 class="section-title" id="view-title">当院の見方</h2>
             <div class="divider"></div>
-            <blockquote class="philosophy-quote">
-                「どこに相談すればいいのかわからない」<br>
-                「こんなことで行っていいのかな」<br><br>
-                そんな不安を抱えた方にも、安心してお話しいただける場所でありたいと考えています。<br>
-                お話を伺いながら、無理のない形でサポートいたします。
-            </blockquote>
-        </div>
-    </section>
-
-    <section class="media" aria-labelledby="media-title">
-        <div class="section-inner">
-            <p class="section-label" style="text-align:center;">MEDIA</p>
-            <p class="section-label-sub" style="text-align:center;">発信・コンテンツ</p>
-            <h2 class="section-title" id="media-title">日常の動きについて、<br>発信しています。</h2>
-            <div class="divider"></div>
-            <p class="media-lead">
-                生活の中の小さな動きに気づくことが、<br>体を知る入口になると考えています。
-            </p>
-            <div class="media-grid">
-                <a href="https://linevoom.line.me/user/_devVhr8SmyBanEr4Eh_HKDh0QDaHEhCPhLZbiIQ"
-                   target="_blank" rel="noopener" class="media-card fade-in">
-                    <p class="media-card-label">LINE VOOM</p>
-                    <h3 class="media-card-title">動きの理由を、図解で伝える</h3>
-                    <p class="media-card-text">靴下を履く・立ち上がる・台所で振り向く。日常の動作について、なぜそう動くのかを図解で解説しています。</p>
-                    <span class="media-card-link">→ VOOMを見る</span>
-                </a>
-                <a href="https://note.com/kokoromotion"
-                   target="_blank" rel="noopener" class="media-card fade-in">
-                    <p class="media-card-label">NOTE</p>
-                    <h3 class="media-card-title">動き方から、体を読み解く。</h3>
-                    <p class="media-card-text">なぜ痛い場所だけを見ないのか。日常の場面から体の使い方の背景を整理しています。</p>
-                    <span class="media-card-link">→ noteを読む</span>
-                </a>
-                <a href="https://drive.google.com/file/d/1-5vqX6v3vBgCfvDTDJOKN5-NYpTL402Z/view?usp=drivesdk"
-                   target="_blank" rel="noopener" class="media-card fade-in">
-                    <p class="media-card-label">観察ガイド PDF</p>
-                    <h3 class="media-card-title">6つの動作の観察ポイント</h3>
-                    <p class="media-card-text">台所・立ち上がり・靴下など、日常6動作の観察ポイントをまとめた無料ガイドです。</p>
-                    <span class="media-card-link">→ ガイドを見る</span>
-                </a>
+            <div class="view-item fade-in">
+                <div class="view-num">01</div>
+                <h3 class="view-title">痛む場所と、よく使っている場所を分けて見ます</h3>
+                <p class="view-text">つらさが出ている場所と、ふだんよく使っている場所は、同じとは限りません。痛む場所だけでなく、姿勢や動き方、日常の体の使い方も確かめながら施術します。</p>
+            </div>
+            <div class="view-item fade-in">
+                <div class="view-num">02</div>
+                <h3 class="view-title">手技・鍼灸・整体を組み合わせます</h3>
+                <p class="view-text">同じ肩や腰のつらさでも、体のどこがどう使われているかは人によって違います。一つの方法にこだわらず、手技・鍼灸・整体などを状態に合わせて組み合わせます。</p>
+            </div>
+            <div class="view-item fade-in">
+                <div class="view-num">03</div>
+                <h3 class="view-title">見えたことをお伝えし、どうするかはご本人が決めます</h3>
+                <p class="view-text">施術の中で見えた体の使い方は、言葉にしてお伝えします。日常の動き方を変えるかどうかは、ご本人が決めることだと考えています。</p>
+            </div>
+            <div class="view-closing fade-in">
+                「こんなことで行っていいのかな」と迷っている段階のお話も伺います。
             </div>
         </div>
     </section>
 
+    <!-- 4. 料金 -->
     <section class="price" aria-labelledby="price-title">
         <div class="section-inner">
             <p class="section-label">PRICE</p>
@@ -414,13 +347,14 @@
             <div class="price-group fade-in">
                 <div class="price-group-title">【交通事故・自賠責保険対応】</div>
                 <table class="price-table">
-                    <tr><td>むち打ち・首や腰の痛み・違和感など</td><td>要相談</td></tr>
+                    <tr><td>むち打ち・首や腰の痛み・違和感など</td><td>お電話で</td></tr>
                 </table>
-                <p class="price-note">※ 自賠責保険が適用となる場合、患者さまのご負担は軽減されます。現在整形外科に通院中の方もまずはご相談ください。</p>
+                <p class="price-note">※ 自賠責保険が適用となる場合、患者さまのご負担は軽減されます。整形外科に通院中の方も、まずはお電話ください。</p>
             </div>
         </div>
     </section>
 
+    <!-- 5. 院内の写真 -->
     <section class="gallery" aria-label="院内ギャラリー">
         <div class="section-inner">
             <p class="section-label">GALLERY</p>
@@ -438,10 +372,11 @@
         </div>
     </section>
 
-    <section class="access" aria-labelledby="access-title">
+    <!-- 6. アクセス・ご予約 -->
+    <section class="access" id="access" aria-labelledby="access-title">
         <div class="section-inner">
             <p class="section-label">ACCESS</p>
-            <p class="section-label-sub" style="color:rgba(255,255,255,0.45);">アクセス・ご予約</p>
+            <p class="section-label-sub">アクセス・ご予約</p>
             <h2 class="section-title" id="access-title">アクセス・ご予約</h2>
             <div class="divider"></div>
             <div class="access-info fade-in">
@@ -453,12 +388,21 @@
                     </div>
                 </div>
                 <div class="access-row">
-                    <span class="access-icon">📞</span>
-                    <div>03-5603-4115</div>
+                    <span class="access-icon">🚉</span>
+                    <div>東京メトロ日比谷線「入谷駅」1番出口から徒歩約3分</div>
                 </div>
                 <div class="access-row">
-                    <span class="access-icon">🚉</span>
-                    <div>東京メトロ日比谷線「入谷駅」より徒歩約3分</div>
+                    <span class="access-icon">🕘</span>
+                    <table class="hours" aria-label="営業時間">
+                        <tr><th>月・火・木・金</th><td>9:00〜12:00<br>13:30〜18:30</td></tr>
+                        <tr><th>水</th><td>9:00〜13:00（午後休診）</td></tr>
+                        <tr><th>土</th><td>9:00〜12:00<br>13:30〜17:00</td></tr>
+                        <tr><th>日・祝</th><td>休診</td></tr>
+                    </table>
+                </div>
+                <div class="access-row">
+                    <span class="access-icon">📞</span>
+                    <div>03-5603-4115</div>
                 </div>
             </div>
             <div class="map-wrap">
@@ -474,6 +418,42 @@
         </div>
     </section>
 
+    <!-- 7. 読む・受け取る -->
+    <section class="media" aria-labelledby="media-title">
+        <div class="section-inner">
+            <p class="section-label">READ</p>
+            <p class="section-label-sub">読む・受け取る</p>
+            <h2 class="section-title" id="media-title">日常の動きについて、<br>書いています。</h2>
+            <div class="divider"></div>
+            <p class="media-lead">
+                生活の中の小さな動きに気づくことが、<br>体を知る入口になると考えています。
+            </p>
+            <div class="media-grid">
+                <a href="https://note.com/kokoromotion"
+                   target="_blank" rel="noopener" class="media-card fade-in">
+                    <p class="media-card-label">NOTE</p>
+                    <h3 class="media-card-title">日常動作の観察ノート</h3>
+                    <p class="media-card-text">靴下を履く、階段を上る、袋を持つ。毎日の動きの中で、体に何が起きているのかを書いています。</p>
+                    <span class="media-card-link">→ noteを読む</span>
+                </a>
+                <a href="https://drive.google.com/file/d/1-5vqX6v3vBgCfvDTDJOKN5-NYpTL402Z/view?usp=drivesdk"
+                   target="_blank" rel="noopener" class="media-card fade-in">
+                    <p class="media-card-label">観察ガイド PDF</p>
+                    <h3 class="media-card-title">6つの動作の観察ポイント</h3>
+                    <p class="media-card-text">台所・立ち上がり・靴下など、日常6動作の観察ポイントをまとめた無料ガイドです。</p>
+                    <span class="media-card-link">→ ガイドを見る</span>
+                </a>
+                <a href="https://lin.ee/VZpvqCC"
+                   target="_blank" rel="noopener" class="media-card fade-in">
+                    <p class="media-card-label">LINE公式アカウント</p>
+                    <h3 class="media-card-title">日常の動きの見方を、LINEで</h3>
+                    <p class="media-card-text">日常の動きの見方を、14日間お届けしています。お返事にはお時間をいただくことがあります。お急ぎの方はお電話で。</p>
+                    <span class="media-card-link">→ 友だち追加する</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <footer>
         <p class="footer-logo">こころ鍼灸接骨院</p>
         <p class="footer-address">
@@ -482,10 +462,6 @@
         </p>
         <p class="footer-copy">© こころ鍼灸接骨院 All Rights Reserved.</p>
     </footer>
-
-    <div class="float-cta" role="navigation" aria-label="予約ボタン">
-        <a href="tel:03-5603-4115" class="float-btn-tel">📞 電話予約 03-5603-4115</a>
-    </div>
 
     <script>
         const observer = new IntersectionObserver((entries) => {
